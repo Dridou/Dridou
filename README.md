@@ -1,4 +1,4 @@
-# Hi, I'm Adrien 👋
+# Hi, I'm Kitsu 👋
 
 **AI architect.** I design software and direct AI to build it: I set the goals, make the decisions and supervise the result.
 
